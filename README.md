@@ -1,4 +1,6 @@
 # process-exporter
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fprocess-exporter.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fprocess-exporter?ref=badge_shield)
+
 Prometheus exporter that mines /proc to report on selected processes.
 
 The premise for this exporter is that sometimes you have apps that are
@@ -158,3 +160,7 @@ comes at a high cost: if you know what processes you care about, you're wasting
 a lot of CPU to compute the usage of everything else that you don't care about.
 The new approach is to minimize resources expended on non-tracked processes and
 to require the user to whitelist the processes to track.  
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fprocess-exporter.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fprocess-exporter?ref=badge_large)
